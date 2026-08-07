@@ -3,7 +3,7 @@ import { localeInterface } from "./localeInterface"
 const locale_en: localeInterface = {
   locale: "en",
   frontpage: {
-    welcome: "Welcome to Broadcast Box",
+    welcome: "Welcome to Broadcast Box..",
     welcome_subtitle: "Broadcast Box is a tool that allows you to efficiently stream high-quality video in real time, using the latest in video codecs and WebRTC technology.",
 
     toggle_watch: "I want to watch",
